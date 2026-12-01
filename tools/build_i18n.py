@@ -248,7 +248,7 @@ def main():
         for row in T:
             h = h.replace(row[0], row[col])
         h = h.replace('<html lang="en">', f'<html lang="{lang}">')
-        h = re.sub(r'(src|href)="((?:brand|img)/[^"]+|styles\.css|favicon-32\.png|apple-touch-icon\.png)"', r'\1="../\2"', h)
+        h = re.sub(r'(src|href)="((?:brand|img)/[^"]+|styles\.css(?:\?v=[^"]*)?|favicon-32\.png|apple-touch-icon\.png)"', r'\1="../\2"', h)
         h = h.replace('content="https://truetallyanalytics.com/"', f'content="https://truetallyanalytics.com/{code}/"')
         h = add_common(h, code, "../", f"https://truetallyanalytics.com/{code}/")
         os.makedirs(code, exist_ok=True)

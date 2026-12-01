@@ -183,3 +183,7 @@ section[id]{scroll-margin-top:84px}
 .form-status.ok{color:#00875F}.form-status.err{color:#B42318}
 .btn[disabled]{opacity:.6;cursor:wait}
 @media (max-width:760px){.row2{grid-template-columns:1fr}}
+.cta>*{min-width:0}
+.form input,.form select,.form textarea{width:100%;box-sizing:border-box}
+.form-status:empty{display:none}
+@media (max-width:760px){.cta-box{padding:22px}}
