@@ -165,14 +165,23 @@ T = [  # (english, portuguese-BR, spanish)
  "Descreva seus sistemas e o relatório de que precisa. Você recebe uma resposta por escrito, com perguntas ou um orçamento fechado. Sem ligações nem reuniões.",
  "Describa sus sistemas y el reporte que necesita. Recibirá una respuesta por escrito, con preguntas o una cotización cerrada. Sin llamadas ni reuniones."),
 ("<p>Email: <a", "<p>E-mail: <a", "<p>Correo: <a"),
-("<h3>What to send</h3>", "<h3>O que enviar</h3>", "<h3>Qué enviar</h3>"),
-("<li>Your main system: QuickBooks Online, Xero, Shopify, NetSuite, Excel or Google Sheets</li>\n          <li>One sample export or a screenshot of the report you use today</li>\n          <li>The questions your report or dashboard should answer</li>\n          <li>Your deadline</li>",
- "<li>Seu sistema principal: QuickBooks Online, Xero, Shopify, NetSuite, Excel ou Google Sheets</li>\n          <li>Um exemplo de exportação ou uma captura de tela do relatório que você usa hoje</li>\n          <li>As perguntas que o relatório ou dashboard deve responder</li>\n          <li>Seu prazo</li>",
- "<li>Su sistema principal: QuickBooks Online, Xero, Shopify, NetSuite, Excel o Google Sheets</li>\n          <li>Una exportación de ejemplo o una captura del reporte que usa hoy</li>\n          <li>Las preguntas que el reporte o dashboard debe responder</li>\n          <li>Su fecha límite</li>"),
-("subject=Free%20scope%20review%20request\">Email us for a free scope review<", "subject=Pedido%20de%20avalia%C3%A7%C3%A3o%20gratuita\">Peça sua avaliação gratuita<", "subject=Solicitud%20de%20evaluaci%C3%B3n%20gratuita\">Solicite su evaluación gratuita<"),
-("Please don't send passwords or sensitive personal data. See our <a href=\"privacy.html\">Privacy Policy</a>.",
- "Não envie senhas nem dados pessoais sensíveis. Veja nossa <a href=\"privacy.html\">Política de Privacidade</a>.",
- "No envíe contraseñas ni datos personales sensibles. Consulte nuestra <a href=\"privacy.html\">Política de Privacidad</a>."),
+("<h3>Request your free scope review</h3>", "<h3>Solicite sua avaliação gratuita</h3>", "<h3>Solicite su evaluación gratuita</h3>"),
+('data-ok="Thank you! Your message was sent. You\'ll get a written reply soon." data-err="Sorry, something went wrong. Please email valdir@truetallyanalytics.com."',
+ 'data-ok="Obrigado! Sua mensagem foi enviada. Você receberá uma resposta por escrito em breve." data-err="Desculpe, algo deu errado. Escreva para valdir@truetallyanalytics.com."',
+ 'data-ok="¡Gracias! Su mensaje fue enviado. Recibirá una respuesta por escrito pronto." data-err="Lo sentimos, algo salió mal. Escriba a valdir@truetallyanalytics.com."'),
+('value="New scope review request - truetallyanalytics.com (EN)"', 'value="Novo pedido de avaliação - truetallyanalytics.com (PT)"', 'value="Nueva solicitud de evaluación - truetallyanalytics.com (ES)"'),
+('value="TrueTally Analytics website"', 'value="Site TrueTally Analytics"', 'value="Sitio TrueTally Analytics"'),
+('<label>Name<input', '<label>Nome<input', '<label>Nombre<input'),
+('<label>Work email<input', '<label>E-mail profissional<input', '<label>Correo de trabajo<input'),
+('<label>Company<input', '<label>Empresa<input', '<label>Empresa<input'),
+('<label>Main system<select', '<label>Sistema principal<select', '<label>Sistema principal<select'),
+('<option>Other</option>', '<option>Outro</option>', '<option>Otro</option>'),
+('<label>What do you need?<textarea', '<label>Do que você precisa?<textarea', '<label>¿Qué necesita?<textarea'),
+('placeholder="The report or dashboard you need, the questions it should answer, and your deadline."', 'placeholder="O relatório ou dashboard de que precisa, as perguntas que ele deve responder e o seu prazo."', 'placeholder="El reporte o dashboard que necesita, las preguntas que debe responder y su fecha límite."'),
+('>Send my request<', '>Enviar pedido<', '>Enviar solicitud<'),
+("You can attach sample files after we reply. Please don't send passwords or sensitive personal data. See our <a href=\"privacy.html\">Privacy Policy</a>.",
+ "Você poderá enviar arquivos de exemplo depois da nossa resposta. Não envie senhas nem dados pessoais sensíveis. Veja nossa <a href=\"privacy.html\">Política de Privacidade</a>.",
+ "Podrá enviar archivos de ejemplo después de nuestra respuesta. No envíe contraseñas ni datos personales sensibles. Consulte nuestra <a href=\"privacy.html\">Política de Privacidad</a>."),
 ("<span>Numbers that tie out.</span>", "<span>Números confiáveis.</span>", "<span>Números que cuadran.</span>"),
 ('<li><a href="#services">Services</a></li>\n      <li><a href="#portfolio">Portfolio</a></li>\n      <li><a href="privacy.html">Privacy</a></li>',
  '<li><a href="#services">Serviços</a></li>\n      <li><a href="#portfolio">Portfólio</a></li>\n      <li><a href="privacy.html">Privacidade</a></li>',
@@ -197,7 +206,30 @@ HREFLANG = ('<link rel="alternate" hreflang="en" href="https://truetallyanalytic
 
 CTA_MARK = '<a href="#contact" class="btn btn-primary btn-sm">'
 
+LD = {
+ "en": ("en", "en_US", "Reconciled month-end reports, Power BI dashboards and data automation for small businesses on QuickBooks Online, Xero, Shopify and Excel."),
+ "pt": ("pt-BR", "pt_BR", "Relatórios de fechamento mensal conciliados, dashboards em Power BI e automação de dados para pequenas empresas."),
+ "es": ("es", "es_419", "Reportes de cierre mensual conciliados, dashboards en Power BI y automatización de datos para pequeñas empresas."),
+}
+
+def jsonld(cur, canonical):
+    import json
+    lang, _, desc = LD[cur]
+    data = {"@context": "https://schema.org", "@graph": [
+      {"@type": "ProfessionalService", "@id": "https://truetallyanalytics.com/#business", "name": "TrueTally Analytics",
+       "url": canonical, "logo": "https://truetallyanalytics.com/brand/TrueTally_Symbol.svg", "image": "https://truetallyanalytics.com/og-image.png",
+       "email": "valdir@truetallyanalytics.com", "description": desc, "inLanguage": lang, "priceRange": "$$",
+       "areaServed": ["United States", "Latin America", "Brazil"],
+       "knowsAbout": ["Power BI", "Data reconciliation", "QuickBooks Online", "Xero", "Shopify", "Excel", "SQL", "Python", "KPI dashboards", "Data automation"],
+       "founder": {"@type": "Person", "name": "Valdir Guimaraes", "jobTitle": "Founder & Data Analytics Consultant"}},
+      {"@type": "WebSite", "@id": "https://truetallyanalytics.com/#website", "url": "https://truetallyanalytics.com/", "name": "TrueTally Analytics", "inLanguage": ["en", "pt-BR", "es"]}]}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
+
 def add_common(html, cur, prefix, canonical):
+    html = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', html, flags=re.S)
+    html = re.sub(r'<meta property="og:locale"[^>]*>\n?', '', html)
+    html = html.replace('<meta property="og:type"', '<meta property="og:locale" content="' + LD[cur][1] + '">\n<meta property="og:type"', 1)
+    html = html.replace('</head>', jsonld(cur, canonical) + '\n</head>', 1)
     html = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{canonical}">\n' + HREFLANG, html, count=1)
     html = re.sub(r'<div class="lang".*?</div>', '', html, flags=re.S)
     html = re.sub(r'<div class="nav-right">(.*?)</div>\s*</div>\s*</header>', lambda m: m.group(1) + "\n  </div>\n</header>", html, count=1, flags=re.S)

@@ -13,6 +13,7 @@
 <link rel="icon" href="brand/TrueTally_Symbol.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TrueTally Analytics">
 <meta property="og:title" content="TrueTally Analytics | Numbers that tie out.">
@@ -25,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://truetallyanalytics.com/#business", "name": "TrueTally Analytics", "url": "https://truetallyanalytics.com/", "logo": "https://truetallyanalytics.com/brand/TrueTally_Symbol.svg", "image": "https://truetallyanalytics.com/og-image.png", "email": "valdir@truetallyanalytics.com", "description": "Reconciled month-end reports, Power BI dashboards and data automation for small businesses on QuickBooks Online, Xero, Shopify and Excel.", "inLanguage": "en", "priceRange": "$$", "areaServed": ["United States", "Latin America", "Brazil"], "knowsAbout": ["Power BI", "Data reconciliation", "QuickBooks Online", "Xero", "Shopify", "Excel", "SQL", "Python", "KPI dashboards", "Data automation"], "founder": {"@type": "Person", "name": "Valdir Guimaraes", "jobTitle": "Founder & Data Analytics Consultant"}}, {"@type": "WebSite", "@id": "https://truetallyanalytics.com/#website", "url": "https://truetallyanalytics.com/", "name": "TrueTally Analytics", "inLanguage": ["en", "pt-BR", "es"]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -192,15 +194,25 @@
         <p>Email: <a href="mailto:valdir@truetallyanalytics.com">valdir@truetallyanalytics.com</a></p>
       </div>
       <div class="cta-box">
-        <h3>What to send</h3>
-        <ul>
-          <li>Your main system: QuickBooks Online, Xero, Shopify, NetSuite, Excel or Google Sheets</li>
-          <li>One sample export or a screenshot of the report you use today</li>
-          <li>The questions your report or dashboard should answer</li>
-          <li>Your deadline</li>
-        </ul>
-        <a class="btn btn-primary block" href="mailto:valdir@truetallyanalytics.com?subject=Free%20scope%20review%20request">Email us for a free scope review</a>
-        <p class="fine">Please don't send passwords or sensitive personal data. See our <a href="privacy.html">Privacy Policy</a>.</p>
+        <h3>Request your free scope review</h3>
+        <form id="contact-form" class="form" action="https://api.web3forms.com/submit" method="POST" data-ok="Thank you! Your message was sent. You'll get a written reply soon." data-err="Sorry, something went wrong. Please email valdir@truetallyanalytics.com.">
+          <input type="hidden" name="access_key" value="de0048b8-a41a-4ed0-9178-a3293b8be78e">
+          <input type="hidden" name="subject" value="New scope review request - truetallyanalytics.com (EN)">
+          <input type="hidden" name="from_name" value="TrueTally Analytics website">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="row2">
+            <label>Name<input type="text" name="name" required autocomplete="name"></label>
+            <label>Work email<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <div class="row2">
+            <label>Company<input type="text" name="company" autocomplete="organization"></label>
+            <label>Main system<select name="system"><option>QuickBooks Online</option><option>Xero</option><option>Shopify</option><option>NetSuite</option><option>Excel / Google Sheets</option><option>Other</option></select></label>
+          </div>
+          <label>What do you need?<textarea name="message" rows="4" required placeholder="The report or dashboard you need, the questions it should answer, and your deadline."></textarea></label>
+          <button type="submit" class="btn btn-primary block">Send my request</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="fine">You can attach sample files after we reply. Please don't send passwords or sensitive personal data. See our <a href="privacy.html">Privacy Policy</a>.</p>
       </div>
     </div>
   </div>
@@ -219,5 +231,10 @@
     <p class="copy">© 2026 TrueTally Analytics. All rights reserved.</p>
   </div>
 </footer>
+<script>
+(function(){var f=document.getElementById('contact-form');if(!f)return;var st=f.querySelector('.form-status'),b=f.querySelector('button[type=submit]');
+f.addEventListener('submit',function(e){e.preventDefault();if(f.botcheck&&f.botcheck.checked)return;b.disabled=true;st.className='form-status';st.textContent='…';
+fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){if(d.success){st.textContent=f.dataset.ok;st.className='form-status ok';f.reset()}else{throw 0}}).catch(function(){st.textContent=f.dataset.err;st.className='form-status err'}).finally(function(){b.disabled=false})});})();
+</script>
 </body>
 </html>
