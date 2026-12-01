@@ -1,134 +1,277 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrueTally Analytics | Power BI, Excel, Python & SQL Data Services</title>
-<meta name="description" content="TrueTally Analytics builds Power BI dashboards, Excel and Google Sheets trackers, and Python/SQL data pipelines for small and mid-size US businesses. Numbers that tie out.">
+<title>TrueTally Analytics — Reconciled reports, dashboards & data automation</title>
+<meta name="description" content="Month-end finance reports, Power BI dashboards and data automation for small businesses on QuickBooks, Xero, Shopify and Excel — checked back to the source, delivered async with a fixed scope.">
+<link rel="canonical" href="https://truetallyanalytics.com/">
+<link rel="icon" href="brand/TrueTally_Symbol.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TrueTally Analytics — Numbers that tie out.">
+<meta property="og:description" content="Reconciled reports, dashboards and data automation for small businesses. Fixed scope, fully async.">
+<meta property="og:url" content="https://truetallyanalytics.com/">
+<meta property="og:image" content="https://truetallyanalytics.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A2540">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#14213d;--muted:#5b6475;--line:#e3e7ee;--bg:#f7f8fb;--accent:#1f7a4d;--card:#fff}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-  a{color:var(--accent)}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-  header{background:var(--ink);color:#fff;padding:56px 0 48px}
-  header .brand{font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin:0 0 14px}
-  header h1{font-size:clamp(28px,4.4vw,44px);line-height:1.15;margin:0 0 16px;max-width:780px}
-  header p{font-size:18px;opacity:.85;max-width:720px;margin:0 0 28px}
-  .btns{display:flex;flex-wrap:wrap;gap:12px}
-  .btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid rgba(255,255,255,.35);color:#fff}
-  .btn.primary{background:#2fa36b;border-color:#2fa36b}
-  section{padding:56px 0;border-bottom:1px solid var(--line)}
-  h2{font-size:26px;margin:0 0 8px}
-  .lead{color:var(--muted);margin:0 0 28px;max-width:720px}
-  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-  .card h3{margin:0 0 6px;font-size:18px}
-  .card p{margin:0;color:var(--muted);font-size:15px}
-  .note{background:#fff8e6;border:1px solid #f1dca4;border-radius:10px;padding:14px 18px;font-size:15px;margin:0 0 28px}
-  .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
-  .item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .item img{width:100%;display:block;border-bottom:1px solid var(--line)}
-  .item .body{padding:18px 20px}
-  .item h3{margin:0 0 6px;font-size:17px}
-  .item p{margin:0 0 10px;color:var(--muted);font-size:15px}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .tag{font-size:12px;background:#eef3f0;color:#1f5f40;border-radius:999px;padding:3px 10px}
-  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-  ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;counter-increment:s}
-  ol.steps li::before{content:counter(s);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
-  ol.steps b{display:block;margin-bottom:4px}
-  ol.steps span{color:var(--muted);font-size:15px}
-  .tools{display:flex;flex-wrap:wrap;gap:10px}
-  .tools span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-weight:600;font-size:15px}
-  footer{padding:40px 0 56px;color:var(--muted);font-size:14px}
-  .contact{background:var(--ink);color:#fff;border-radius:14px;padding:32px}
-  .contact h2{color:#fff}
-  .contact p{opacity:.85;margin:0 0 20px}
+body{margin:0;background:#F4F7FA}
+a{color:#0D47A1;text-decoration:none}a:hover{color:#0A3580}
+h1,h2,h3{font-family:Inter,sans-serif;font-optical-sizing:auto}
+img{max-width:100%}
+@media (max-width:640px){h1{font-size:40px!important}h2{font-size:30px!important}#how>div,#contact>div{padding:36px 22px!important}}
 </style>
 </head>
 <body>
+<div style="background:#F4F7FA;color:#0A2540;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6">
 
-<header>
-  <div class="wrap">
-    <p class="brand">TrueTally Analytics · South Florida, USA</p>
-    <h1>Dashboards and data pipelines where every number ties out.</h1>
-    <p>Power BI dashboards, Excel and Google Sheets trackers, and Python/SQL data cleaning for small and mid-size US businesses. Fully async: send your files, get tested results back.</p>
-    <div class="btns">
-      <a class="btn primary" href="#work">See the work</a>
-    </div>
-  </div>
-</header>
+<main>
+<section id="top" style="background:linear-gradient(135deg,#EEF3F8 0%,#E3F0FF 50%,#E6FAF3 100%);overflow:hidden">
+<nav aria-label="Main" style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="#top" style="display:flex;align-items:center"><img src="brand/TrueTally_Logo_Horizontal.svg" alt="TrueTally Analytics" style="height:46px;width:auto"></a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:15px;font-weight:500">
+<a href="#services" style="color:#334155">Services</a>
+<a href="#portfolio" style="color:#334155">Portfolio</a>
+<a href="#how" style="color:#334155">How it works</a>
+<a href="#about" style="color:#334155">About</a>
 
-<section>
-  <div class="wrap">
-    <h2>What I do</h2>
-    <p class="lead">Practical data work for teams that run on spreadsheets and need answers they can trust.</p>
-    <div class="grid3">
-      <div class="card"><h3>Power BI dashboards</h3><p>Sales, profitability, budget vs. actual and operations dashboards built from Excel, Shopify, QuickBooks or CSV exports.</p></div>
-      <div class="card"><h3>Excel &amp; Google Sheets</h3><p>KPI dashboards, budgets and trackers with Apps Script automations, scheduled email digests and US-format reporting.</p></div>
-      <div class="card"><h3>Python, SQL &amp; n8n automation</h3><p>Merge, dedupe and reconcile files from different systems, including bank reconciliations from Xero and QuickBooks exports. Optional load into MySQL with Power BI-ready views, or a scheduled n8n workflow that alerts you when numbers don't match.</p></div>
-    </div>
-  </div>
+<a href="#contact" style="background:#0D47A1;color:#fff;font-weight:600;padding:11px 22px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;box-shadow:0 8px 20px rgba(13,71,161,.3)">Get Started</a>
+</div>
+</nav>
+
+<div style="max-width:1200px;margin:0 auto;padding:56px 24px 96px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:1 1 480px;min-width:0">
+<span style="display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #C9D6E3;color:#0D47A1;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px">Data &amp; automation for small businesses</span>
+<h1 style="margin:20px 0 0;font-size:60px;line-height:1.08;letter-spacing:-0.035em;font-weight:800">Reports and dashboards with <span style="background:linear-gradient(90deg,#0D47A1,#00A982);-webkit-background-clip:text;background-clip:text;color:transparent">numbers that tie out.</span></h1>
+<p style="margin:22px 0 0;font-size:19px;color:#475569;max-width:540px">We turn your QuickBooks, Xero, Shopify and Excel exports into reconciled month-end reports, Power BI dashboards and automations — checked back to the source and delivered with a fixed scope.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+<a href="#contact" style="background:#0D47A1;color:#fff;font-weight:600;padding:15px 28px;border-radius:999px;min-height:48px;box-sizing:border-box;box-shadow:0 10px 24px rgba(13,71,161,.32)">Get a free scope review</a>
+<a href="#portfolio" style="display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0A2540;font-weight:600;padding:15px 24px;border-radius:999px;min-height:48px;box-sizing:border-box;border:1px solid #D3DDE8"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0D47A1"></circle><path d="M10 8l6 4-6 4z" fill="#fff"></path></svg>See sample work</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:14px;color:#475569">
+<span style="display:flex;gap:8px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A982" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>No calls needed</span>
+<span style="display:flex;gap:8px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A982" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Fixed written quote</span>
+<span style="display:flex;gap:8px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00A982" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Your data stays private</span>
+</div>
+</div>
+
+<div style="flex:1 1 440px;min-width:0;position:relative;min-height:440px">
+<div style="position:absolute;inset:30px 10px 20px 40px;border-radius:32px;background:linear-gradient(140deg,#0A2540,#0D47A1 55%,#1E88FF);opacity:.95"></div>
+<div style="position:relative;margin:70px 30px 0 0;background:#fff;border-radius:20px;padding:24px;box-shadow:0 30px 60px rgba(15,23,42,.18)">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><strong style="font-family:Inter,sans-serif;font-size:16px">Month-end finance pack</strong><span style="font-size:12px;color:#64748B">Sample · fictional company</span></div>
+<img src="img/p15.jpg" alt="Sample month-end finance dashboard" style="width:100%;border-radius:12px;margin-top:14px;display:block;border:1px solid #E1E8F0">
+</div>
+<div style="position:absolute;top:20px;left:0;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(15,23,42,.16);display:flex;gap:12px;align-items:center">
+<span style="width:36px;height:36px;border-radius:50%;background:#D6F7EC;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00875F" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span>
+<span style="font-size:13px;line-height:1.35"><strong style="display:block;font-size:14px">Bank vs. ledger</strong><span style="color:#00875F;font-weight:600">Tied out</span></span>
+</div>
+<div style="position:absolute;bottom:0;left:10px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(15,23,42,.16);display:flex;gap:12px;align-items:center">
+<span style="width:36px;height:36px;border-radius:50%;background:#FEF3C7;display:flex;align-items:center;justify-content:center;font-weight:800;color:#B45309">!</span>
+<span style="font-size:13px;line-height:1.35"><strong style="display:block;font-size:14px">Shopify payouts</strong><span style="color:#B45309;font-weight:600">2 items to review</span></span>
+</div>
+<div style="position:absolute;bottom:40px;right:0;background:#0A2540;color:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(15,23,42,.25);font-size:13px;line-height:1.35">
+<strong style="display:block;font-size:14px">Inventory roll-forward</strong><span style="color:#5FE3C0;font-weight:600">✓ Tied out</span>
+</div>
+</div>
+</div>
 </section>
 
-<section id="work">
-  <div class="wrap">
-    <h2>Portfolio</h2>
-    <p class="lead">Each project below is a working demo built and tested end to end.</p>
-    <p class="note"><b>Please note:</b> all portfolio projects use <b>fictional companies and synthetic data</b> created for demonstration. They are not client work, and no client data is shown on this page.</p>
-    <div class="work">
-      <div class="item"><img src="img/p01.jpg" alt="Sales and profitability Power BI dashboard, fictional retailer" loading="lazy"><div class="body"><h3>Retail margin</h3><p>Where margin leaks: deep discounts (15%+ earn 34.8% GM vs 40.2%), 29 products below a 30% demo threshold, and categories that sell more than they earn. A 12% cap is shown as a labeled what-if. 9 reconciliation checks pass.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Retail</span><span class="tag">Discounts &amp; margin</span></div></div></div>
-      <div class="item"><img src="img/p02.jpg" alt="E-commerce sales and marketing Power BI dashboard, fictional company" loading="lazy"><div class="body"><h3>E-commerce sales &amp; marketing</h3><p>Does ad spend pay back every month? MER against a 5x floor, blended CAC against a $50 ceiling, campaign costs (no UTM, so no return is claimed), products and refunds. Demo targets are labeled. 4 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">E-commerce</span><span class="tag">Marketing spend</span></div></div></div>
-      <div class="item"><img src="img/p03.jpg" alt="Budget vs actual Power BI dashboard, fictional company" loading="lazy"><div class="body"><h3>Budget vs. actual</h3><p>Which costs really ran over once variable costs are flexed to actual sales, whether payroll is too heavy in slow months, and the action for each month that missed the plan. Home-services business.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Finance</span></div></div></div>
-      <div class="item"><img src="img/p04.jpg" alt="Fix-and-flip deal Power BI dashboard, fictional flipper" loading="lazy"><div class="body"><h3>Fix-and-flip deals</h3><p>Where flips lose ROI: deals bought above the 70% rule earned 15.8% vs 23.4%, which active deals to watch, and which trades and contractors blow the rehab budget. Estimates are labeled. 5 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Real estate</span><span class="tag">Rehab cost</span></div></div></div>
-      <div class="item"><img src="img/p05.jpg" alt="Restaurant operations Power BI dashboard, fictional restaurant group" loading="lazy"><div class="body"><h3>Restaurant operations</h3><p>Where food and labor cost leak and what to fix this month: one location's spring schedule ($68.6K over the labor target), which dishes to reprice and which to re-cost, and what delivery promos really cost. Demo targets are labeled. 5 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">Restaurants</span><span class="tag">Labor &amp; food cost</span></div></div></div>
-      <div class="item"><img src="img/p06.jpg" alt="Supply chain control tower Power BI dashboard, fictional distributor" loading="lazy"><div class="body"><h3>Supply chain control tower</h3><p>Where on-time, in-full delivery is lost (4,186 orders short vs 3,202 late), why deliveries are late (1,963 sat 3+ days at the dock), and which distribution center needs space before the peak. Demo targets and estimates are labeled. 4 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Logistics</span></div></div></div>
-      <div class="item"><img src="img/p07.jpg" alt="SaaS subscription metrics Power BI dashboard, fictional software company" loading="lazy"><div class="body"><h3>SaaS subscription metrics</h3><p>Whether retention is good enough to grow on (NRR 106%, GRR 88%), where MRR leaks by plan, and which acquisition channel earns the most per trial ($138 vs $53). Demo targets and estimates are labeled. 5 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">SaaS</span><span class="tag">Retention</span></div></div></div>
-      <div class="item"><img src="img/p08.jpg" alt="People analytics Power BI dashboard, fictional health network" loading="lazy"><div class="body"><h3>People analytics</h3><p>Where turnover is concentrated (Patient Services + Nursing: 63% of leavers on 50% of headcount), how many leave in their first year (35%), and where to start retention and recruiting fixes. Demo targets are labeled. 4 automated tests.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">HR</span></div></div></div>
-      <div class="item"><img src="img/p09.jpg" alt="Google Sheets maintenance tracker with Apps Script, fictional company" loading="lazy"><div class="body"><h3>Maintenance tracker in Google Sheets</h3><p>Each refresh writes what to clear first (e.g. 23 overdue, 10 life-safety), overdue rate by site and technician vs a demo target, one-click service logging and a daily email via Apps Script. 14 automated tests.</p><div class="tags"><span class="tag">Google Sheets</span><span class="tag">Apps Script</span></div></div></div>
-      <div class="item"><img src="img/p10.jpg" alt="Excel to MySQL pipeline: lines removed, rows held out to fix, lines loaded, reconciliation checks" loading="lazy"><div class="body"><h3>Excel tracker to MySQL database</h3><p>Messy workbook cleaned in Python and loaded to a MySQL star schema: 13 double entries removed, 3 rows sent back with the exact cell to fix. 6 of 6 reconciliation checks pass, totals match to the cent.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">MySQL</span></div></div></div>
-      <div class="item"><img src="img/p11.jpg" alt="Multi-store sales reconciliation report" loading="lazy"><div class="body"><h3>Multi-store sales reconciliation</h3><p>Four store exports in different formats reconciled to bank deposits. The net variance (+$441.38) hides $521.38 to resolve on 2 store-days; the report says what to do about each one. 17 automated tests.</p><div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Excel</span></div></div></div>
-      <div class="item"><img src="img/p12.jpg" alt="Bank reconciliation for Xero and QuickBooks Online, fictional company" loading="lazy"><div class="body"><h3>Bank reconciliation for Xero &amp; QuickBooks</h3><p>Bank statement vs. Xero or QuickBooks Online export. Ties to $0.00 and lists what to post: a returned customer check, fees, interest and a keying error that overstate book cash by $1,903. Same ledger as the Xero finance pack. 6 automated tests.</p><div class="tags"><span class="tag">Python</span><span class="tag">Xero</span><span class="tag">QuickBooks</span><span class="tag">Excel</span></div></div></div>
-      <div class="item"><img src="img/p14.jpg" alt="n8n workflow reconciling Shopify orders to payouts, fictional store" loading="lazy"><div class="body"><h3>Shopify payout reconciliation in n8n</h3><p>Daily n8n workflow ties Shopify payouts to orders and sends one alert a client can act on: $2,047.65 still owed on 2 days, with the inquiry to open. Month view, and output that matches an independent Python check to the cent (7 tests).</p><div class="tags"><span class="tag">n8n</span><span class="tag">Shopify</span><span class="tag">Automation</span></div></div></div>
-      <div class="item"><img src="img/p15.jpg" alt="Xero month-end finance pack in Power BI, fictional company" loading="lazy"><div class="body"><h3>Xero month-end finance pack</h3><p>Who to chase this week, whether cash covers next month's bills, and whether the month is ready to close. Eight tie-outs, including the bank reconciliation, must pass at $0.00. Estimates are labeled. 9 automated tests.</p><div class="tags"><span class="tag">Xero</span><span class="tag">Power BI</span><span class="tag">Finance</span></div></div></div>
-      <div class="item"><img src="img/p16.jpg" alt="Inventory and logistics Power BI report from QuickBooks Online exports, fictional distributor" loading="lazy"><div class="body"><h3>Inventory &amp; logistics from QuickBooks Online</h3><p>What to reorder today, where cash is sitting, why orders are late and which suppliers put stock at risk. Every chart ends with the action to take; every report ties out to QuickBooks. 14 automated tests.</p><div class="tags"><span class="tag">QuickBooks</span><span class="tag">Power BI</span><span class="tag">Inventory</span></div></div></div>
-    </div>
-  </div>
+<section aria-label="Systems we work with" style="max-width:1200px;margin:-36px auto 0;padding:0 24px;position:relative">
+<div style="background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(15,23,42,.08);padding:22px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 14px">
+<span style="font-size:13px;font-weight:600;color:#64748B;margin-right:8px">WORKS WITH YOUR DATA FROM</span>
+<span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">QuickBooks Online</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Xero</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Shopify</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">NetSuite</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Excel</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Google Sheets</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Power BI</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">Python &amp; SQL</span><span style="background:#E9EEF3;color:#1E293B;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px">n8n</span>
+</div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="lead">Fully async. No calls needed.</p>
-    <ol class="steps">
-      <li><b>Send your files</b><span>Share your exports and a short note on the result you need.</span></li>
-      <li><b>I build and reconcile</b><span>Every total is checked against the source before delivery.</span></li>
-      <li><b>You review</b><span>Get the files plus a short summary of what changed and why.</span></li>
-      <li><b>Revisions</b><span>Request changes in writing, within your package.</span></li>
-    </ol>
-  </div>
+<section id="services" style="max-width:1200px;margin:0 auto;padding:100px 24px 40px">
+<div style="text-align:center;max-width:720px;margin:0 auto">
+<span style="color:#0D47A1;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">Our services</span>
+<h2 style="margin:10px 0 0;font-size:42px;line-height:1.15;letter-spacing:-0.03em;font-weight:800">Clean, reconciled data your business can act on</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:48px">
+<article style="background:#fff;border-radius:22px;padding:32px;box-shadow:0 14px 40px rgba(15,23,42,.06);border:1px solid #E1E8F0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#0D47A1,#00A982);display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg></span>
+<h3 style="margin:0;font-size:22px">Month-end finance reports</h3>
+<p style="margin:0;color:#475569">QuickBooks, Xero or Shopify exports become a reconciled month-end pack — P&amp;L, AR aging, cash and payout checks — that refreshes with one click.</p>
+<p style="margin:auto 0 0;padding-top:14px;border-top:1px solid #E9EEF3;font-weight:700">Starting at $150 <span style="font-weight:500;color:#64748B">· retainer from $300/mo</span></p>
+</article>
+<article style="background:#fff;border-radius:22px;padding:32px;box-shadow:0 14px 40px rgba(15,23,42,.06);border:1px solid #E1E8F0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#1E88FF,#0D47A1);display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"></path><path d="M3 12l9 4 9-4M3 17l9 4 9-4"></path></svg></span>
+<h3 style="margin:0;font-size:22px">Logistics &amp; inventory analytics</h3>
+<p style="margin:0;color:#475569">Know what's in stock, what's late and what to reorder — built by a former Supply Chain &amp; Logistics Manager, in Excel and Power BI.</p>
+<p style="margin:auto 0 0;padding-top:14px;border-top:1px solid #E9EEF3;font-weight:700">Quote after free review <span style="font-weight:500;color:#64748B">· fixed price</span></p>
+</article>
+<article style="background:#fff;border-radius:22px;padding:32px;box-shadow:0 14px 40px rgba(15,23,42,.06);border:1px solid #E1E8F0;display:flex;flex-direction:column;gap:14px">
+<span style="width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#00A982,#00A982);display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6"></path><path d="M5 15a8 8 0 0 0 14 2M19 9A8 8 0 0 0 5 7"></path></svg></span>
+<h3 style="margin:0;font-size:22px">Dashboards &amp; automation</h3>
+<p style="margin:0;color:#475569">Power BI dashboards, Excel and Google Sheets models, and n8n, Python or Apps Script automations that end the copy-paste.</p>
+<p style="margin:auto 0 0;padding-top:14px;border-top:1px solid #E9EEF3;font-weight:700">Starting at $35 <span style="font-weight:500;color:#64748B">· Power BI from $50</span></p>
+</article>
+</div>
+<p style="text-align:center;margin:20px 0 0;font-size:13px;color:#64748B">Final price after a free written review of your files and scope. Not included: bookkeeping, tax work or data entry.</p>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>Tools</h2>
-    <div class="tools"><span>Power BI</span><span>DAX</span><span>Excel</span><span>Google Sheets</span><span>Apps Script</span><span>Python</span><span>pandas</span><span>SQL</span><span>MySQL</span><span>n8n</span><span>Xero</span><span>QuickBooks Online</span></div>
-  </div>
+<section id="how" style="padding:40px 24px">
+<div style="max-width:1200px;margin:0 auto;background:linear-gradient(135deg,#0A2540,#0D3B7A 55%,#0D47A1);border-radius:32px;padding:64px 48px;color:#fff;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+<div style="max-width:560px"><span style="color:#5FE3C0;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">How it works</span>
+<h2 style="margin:10px 0 0;font-size:40px;line-height:1.15;letter-spacing:-0.03em;font-weight:800">Async, fixed scope, no surprises.</h2></div>
+<p style="margin:0;color:#C9D6E3;max-width:380px">50% upfront and 50% on delivery. Client files are kept confidential and deleted after the project closes.</p>
+</div>
+<ol style="list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px">
+<li style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px"><span style="display:inline-flex;width:40px;height:40px;border-radius:12px;background:#0D47A1;align-items:center;justify-content:center;font-weight:800">1</span><h3 style="margin:14px 0 6px;font-size:19px">Send your files</h3><p style="margin:0;color:#C9D6E3;font-size:15px">Sample exports and a few lines on what you need.</p></li>
+<li style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px"><span style="display:inline-flex;width:40px;height:40px;border-radius:12px;background:#0D47A1;align-items:center;justify-content:center;font-weight:800">2</span><h3 style="margin:14px 0 6px;font-size:19px">Free scope review</h3><p style="margin:0;color:#C9D6E3;font-size:15px">A written scope, timeline and fixed quote.</p></li>
+<li style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px"><span style="display:inline-flex;width:40px;height:40px;border-radius:12px;background:#0D47A1;align-items:center;justify-content:center;font-weight:800">3</span><h3 style="margin:14px 0 6px;font-size:19px">Build &amp; tie out</h3><p style="margin:0;color:#C9D6E3;font-size:15px">Every number checked back to your systems.</p></li>
+<li style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px"><span style="display:inline-flex;width:40px;height:40px;border-radius:12px;background:#00A982;align-items:center;justify-content:center;font-weight:800">4</span><h3 style="margin:14px 0 6px;font-size:19px">Deliver &amp; refresh</h3><p style="margin:0;color:#C9D6E3;font-size:15px">Files, dashboard and a short refresh guide.</p></li>
+</ol>
+</div>
 </section>
 
-<section style="border-bottom:0">
-  <div class="wrap">
-    <div class="contact">
-      <h2>Have messy data or a report that never matches?</h2>
-      <p>Send a message through the freelance platform where you found me, with a sample file and what you need. You'll get a written reply, usually within one business day.</p>
-    </div>
-  </div>
+<section id="portfolio" style="max-width:1200px;margin:0 auto;padding:80px 24px 40px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+<div><span style="color:#0D47A1;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">Portfolio</span>
+<h2 style="margin:10px 0 0;font-size:42px;letter-spacing:-0.03em;font-weight:800">Sample work</h2></div>
+<p style="margin:0;color:#64748B;font-size:14px;max-width:440px">All samples use fictional companies and synthetic data. Client work is confidential and never published.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;margin-top:40px">
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p15.jpg" alt="Xero month-end finance pack — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">XERO · POWER BI · FINANCE</span>
+<h3 style="margin:0;font-size:19px">Xero month-end finance pack</h3>
+<p style="margin:0;color:#475569;font-size:15px">Who to chase this week, whether cash covers next month&#x27;s bills, and whether the month is ready to close. Eight tie-outs, including the bank reconciliation, must pass at $0.00. Estimates are labeled. 9 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p12.jpg" alt="Bank reconciliation for Xero &amp; QuickBooks — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">PYTHON · XERO · QUICKBOOKS</span>
+<h3 style="margin:0;font-size:19px">Bank reconciliation for Xero &amp; QuickBooks</h3>
+<p style="margin:0;color:#475569;font-size:15px">Bank statement vs. Xero or QuickBooks Online export. Ties to $0.00 and lists what to post: a returned customer check, fees, interest and a keying error that overstate book cash by $1,903. 6 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p14.jpg" alt="Shopify payout reconciliation in n8n — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">n8n · SHOPIFY · AUTOMATION</span>
+<h3 style="margin:0;font-size:19px">Shopify payout reconciliation in n8n</h3>
+<p style="margin:0;color:#475569;font-size:15px">Daily n8n workflow ties Shopify payouts to orders and sends one alert a client can act on: $2,047.65 still owed on 2 days, with the inquiry to open. Matches an independent Python check to the cent (7 tests).</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p16.jpg" alt="Inventory &amp; logistics from QuickBooks Online — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">QUICKBOOKS · POWER BI · INVENTORY</span>
+<h3 style="margin:0;font-size:19px">Inventory &amp; logistics from QuickBooks Online</h3>
+<p style="margin:0;color:#475569;font-size:15px">What to reorder today, where cash is sitting, why orders are late and which suppliers put stock at risk. Every chart ends with the action to take; every report ties out to QuickBooks. 14 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p06.jpg" alt="Supply chain control tower — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">POWER BI · DAX · LOGISTICS</span>
+<h3 style="margin:0;font-size:19px">Supply chain control tower</h3>
+<p style="margin:0;color:#475569;font-size:15px">Where on-time, in-full delivery is lost (4,186 orders short vs 3,202 late), why deliveries are late, and which distribution center needs space before the peak. Demo targets and estimates are labeled. 4 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p11.jpg" alt="Multi-store sales reconciliation — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">PYTHON · PANDAS · EXCEL</span>
+<h3 style="margin:0;font-size:19px">Multi-store sales reconciliation</h3>
+<p style="margin:0;color:#475569;font-size:15px">Four store exports in different formats reconciled to bank deposits. The net variance (+$441.38) hides $521.38 to resolve on 2 store-days; the report says what to do about each one. 17 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p01.jpg" alt="Retail margin — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">POWER BI · RETAIL</span>
+<h3 style="margin:0;font-size:19px">Retail margin</h3>
+<p style="margin:0;color:#475569;font-size:15px">Where margin leaks: deep discounts (15%+ earn 34.8% GM vs 40.2%), 29 products below a 30% demo threshold, and categories that sell more than they earn. 9 reconciliation checks pass.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p09.jpg" alt="Maintenance tracker in Google Sheets — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">GOOGLE SHEETS · APPS SCRIPT</span>
+<h3 style="margin:0;font-size:19px">Maintenance tracker in Google Sheets</h3>
+<p style="margin:0;color:#475569;font-size:15px">Each refresh writes what to clear first (e.g. 23 overdue, 10 life-safety), overdue rate by site and technician vs a demo target, one-click service logging and a daily email via Apps Script. 14 automated tests.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+<article style="background:#fff;border-radius:22px;overflow:hidden;border:1px solid #E1E8F0;box-shadow:0 14px 40px rgba(15,23,42,.06);display:flex;flex-direction:column">
+<img loading="lazy" width="1200" height="900" src="img/p10.jpg" alt="Excel tracker to MySQL database — sample dashboard" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid #E1E8F0">
+<div style="padding:22px 26px 26px;display:flex;flex-direction:column;gap:8px;flex:1">
+<span style="align-self:flex-start;font-size:12px;color:#0D47A1;background:#E9EEF3;font-weight:700;letter-spacing:.03em;padding:3px 10px;border-radius:999px">PYTHON · SQL · MYSQL</span>
+<h3 style="margin:0;font-size:19px">Excel tracker to MySQL database</h3>
+<p style="margin:0;color:#475569;font-size:15px">Messy workbook cleaned in Python and loaded to a MySQL star schema: 13 double entries removed, 3 rows sent back with the exact cell to fix. 6 of 6 reconciliation checks pass, totals match to the cent.</p>
+<p style="margin:auto 0 0;padding-top:10px;font-size:13px;color:#64748B">Fictional company · synthetic data</p>
+</div>
+</article>
+
+</div>
 </section>
 
-<footer>
-  <div class="wrap">© 2026 TrueTally Analytics · Valdir Guimarães · South Florida, USA. Portfolio projects use fictional companies and synthetic data.</div>
+<section id="about" style="max-width:1200px;margin:0 auto;padding:80px 24px 40px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<div style="flex:0 1 380px;min-width:0;height:340px;border-radius:28px;background:linear-gradient(140deg,#E9EEF3,#E3F0FF);display:flex;align-items:center;justify-content:center"><img src="brand/TrueTally_Symbol.svg" alt="" width="170" height="170" style="opacity:.95"></div>
+<div style="flex:1 1 460px;min-width:0">
+<span style="color:#0D47A1;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">About</span>
+<h2 style="margin:10px 0 0;font-size:38px;line-height:1.2;letter-spacing:-0.03em;font-weight:800">Built by an operator who lived inside the numbers</h2>
+<p style="margin:18px 0 0;color:#475569;font-size:17px">I'm Valdir Guimarães, founder of TrueTally Analytics and a former Supply Chain &amp; Logistics Manager at the distribution center of TAM Airlines (LATAM Group), where I built KPI reporting with SQL, Excel/VBA, DAX, Power BI and Python. In the US, I've worked as an IT and business analysis consultant for small and mid-size companies.</p>
+<p style="margin:14px 0 0;color:#475569;font-size:17px">TrueTally exists so owners can trust their numbers without spending nights in spreadsheets. English, Portuguese and Spanish.</p>
+</div>
+</section>
+
+<section id="contact" style="max-width:1200px;margin:0 auto;padding:60px 24px 100px">
+<div style="border-radius:32px;background:linear-gradient(135deg,#0D47A1,#1E88FF 55%,#00A982);padding:56px 48px;display:flex;flex-wrap:wrap;gap:48px;color:#fff;box-sizing:border-box">
+<div style="flex:1 1 340px;min-width:0">
+<span style="color:#CFFAFE;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase">Free scope review</span>
+<h2 style="margin:10px 0 0;font-size:40px;line-height:1.15;letter-spacing:-0.03em;font-weight:800">Tell us what needs to tie out.</h2>
+<p style="margin:16px 0 0;color:#E0E7FF">Describe your systems and the report you need. You'll get a written reply with questions or a fixed quote — no calls needed.</p>
+<p style="margin:24px 0 0;color:#E0E7FF">Or email <a href="mailto:valdir@truetallyanalytics.com" style="color:#fff;font-weight:600;text-decoration:underline">valdir@truetallyanalytics.com</a></p>
+</div>
+<div style="flex:1 1 420px;min-width:0;background:#fff;border-radius:22px;padding:28px;color:#0A2540;box-sizing:border-box">
+<h3 style="margin:0;font-size:20px">What to send</h3>
+<ul style="margin:12px 0 0;padding-left:20px;color:#475569;line-height:1.8">
+<li>Your main system (QuickBooks Online, Xero, Shopify, NetSuite, Excel or Google Sheets)</li>
+<li>One sample export or a screenshot of the report you use today</li>
+<li>What the final report or dashboard should answer</li>
+<li>Your deadline</li>
+</ul>
+<a href="mailto:valdir@truetallyanalytics.com?subject=Free%20scope%20review%20request" style="display:block;text-align:center;margin-top:22px;background:#0D47A1;color:#fff;font-weight:700;font-size:16px;border-radius:999px;padding:15px;box-shadow:0 10px 24px rgba(13,71,161,.3)">Email us for a free scope review</a>
+<p style="margin:12px 0 0;font-size:12px;color:#64748B">Please don't send passwords or sensitive personal data. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer style="background:#0A2540;color:#C9D6E3">
+<div style="max-width:1200px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:14px">
+<span style="display:flex;align-items:center;gap:16px"><img src="brand/TrueTally_Logo_Horizontal_White.svg" alt="TrueTally Analytics" style="height:34px;width:auto"><span>Numbers that tie out. · © 2026</span></span>
+<span style="display:flex;gap:22px;flex-wrap:wrap"><a href="#services" style="color:#C9D6E3">Services</a><a href="privacy.html" style="color:#C9D6E3">Privacy</a><a href="mailto:valdir@truetallyanalytics.com" style="color:#C9D6E3">valdir@truetallyanalytics.com</a></span>
+</div>
 </footer>
-
+</div>
 </body>
 </html>
