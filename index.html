@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261201d">
+<link rel="stylesheet" href="styles.css?v=20261201e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://truetallyanalytics.com/#business", "name": "TrueTally Analytics", "url": "https://truetallyanalytics.com/", "logo": "https://truetallyanalytics.com/brand/TrueTally_Symbol.svg", "image": "https://truetallyanalytics.com/og-image.png", "email": "contact@truetallyanalytics.com", "description": "Reconciled month-end reports, Power BI dashboards and data automation for small businesses on QuickBooks Online, Xero, Shopify and Excel.", "inLanguage": "en", "priceRange": "$$", "areaServed": ["United States", "Latin America", "Brazil"], "knowsAbout": ["Power BI", "Data reconciliation", "QuickBooks Online", "Xero", "Shopify", "Excel", "SQL", "Python", "KPI dashboards", "Data automation"], "founder": {"@type": "Person", "name": "Valdir Guimaraes", "jobTitle": "Founder & Data Analytics Consultant"}}, {"@type": "WebSite", "@id": "https://truetallyanalytics.com/#website", "url": "https://truetallyanalytics.com/", "name": "TrueTally Analytics", "inLanguage": ["en", "pt-BR", "es"]}]}</script>
 </head>
 <body>
@@ -241,14 +241,14 @@ fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new For
 (function(){var L={'en':['Watch demo','Close'],'pt-BR':['Ver demonstração','Fechar'],'es':['Ver demostración','Cerrar']}[document.documentElement.lang]||['Watch demo','Close'];
 var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,hover=window.matchMedia&&matchMedia('(hover: hover)').matches;
 var dlg;function base(m){return m.querySelector('img').getAttribute('src').replace(/[^\/]+$/,'')+m.dataset.video}
-function open(m){if(!dlg){dlg=document.createElement('dialog');dlg.className='vid-modal';dlg.innerHTML='<button type="button" class="vid-close" aria-label="'+L[1]+'">&times;</button><video controls muted playsinline preload="none"></video>';document.body.appendChild(dlg);
+function open(m){if(!dlg){dlg=document.createElement('dialog');dlg.className='vid-modal';dlg.style.cssText='padding:0;border:0;border-radius:14px;background:#0d1424;width:min(1100px,94vw);max-width:94vw';dlg.innerHTML='<button type="button" class="vid-close" aria-label="'+L[1]+'">&times;</button><video controls muted playsinline preload="none"></video>';document.body.appendChild(dlg);dlg.querySelector('video').style.cssText='display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0d1424';dlg.querySelector('.vid-close').style.cssText='position:absolute;top:8px;right:8px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(10,37,64,.9);color:#fff;font-size:24px;line-height:1;cursor:pointer';
 dlg.querySelector('.vid-close').onclick=function(){dlg.close()};dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});dlg.addEventListener('close',function(){var v=dlg.querySelector('video');v.pause();v.removeAttribute('src');v.load()})}
 var v=dlg.querySelector('video');v.src=base(m)+'_demo.mp4';v.setAttribute('aria-label',m.querySelector('img').alt);dlg.showModal();var p=v.play();if(p)p.catch(function(){})}
-document.querySelectorAll('.media[data-video]').forEach(function(m){var b=document.createElement('span');b.className='play-badge';b.textContent='\u25B6 '+L[0];m.appendChild(b);
+document.querySelectorAll('.media[data-video]').forEach(function(m){var b=document.createElement('span');b.className='play-badge';b.style.cssText='position:absolute;left:12px;bottom:12px;background:rgba(10,37,64,.9);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;pointer-events:none';m.style.position='relative';m.style.overflow='hidden';m.style.cursor='pointer';b.textContent='\u25B6 '+L[0];m.appendChild(b);
 m.setAttribute('role','button');m.tabIndex=0;m.setAttribute('aria-label',L[0]+': '+m.querySelector('img').alt);
 m.addEventListener('click',function(){open(m)});m.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(m)}});
-if(hover&&!calm){var lv;m.addEventListener('mouseenter',function(){if(!lv){lv=document.createElement('video');lv.muted=true;lv.loop=true;lv.playsInline=true;lv.setAttribute('aria-hidden','true');lv.src=base(m)+'_loop.mp4';m.insertBefore(lv,b)}m.classList.add('playing');var p=lv.play();if(p)p.catch(function(){})});
-m.addEventListener('mouseleave',function(){m.classList.remove('playing');if(lv)lv.pause()})}})})();
+if(hover&&!calm){var lv;m.addEventListener('mouseenter',function(){if(!lv){lv=document.createElement('video');lv.muted=true;lv.loop=true;lv.playsInline=true;lv.setAttribute('aria-hidden','true');lv.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#0d1424;opacity:0;transition:opacity .25s';lv.src=base(m)+'_loop.mp4';m.insertBefore(lv,b)}m.classList.add('playing');lv.style.opacity='1';var p=lv.play();if(p)p.catch(function(){})});
+m.addEventListener('mouseleave',function(){m.classList.remove('playing');if(lv){lv.style.opacity='0';lv.pause()}})}})})();
 </script>
 </body>
 </html>
