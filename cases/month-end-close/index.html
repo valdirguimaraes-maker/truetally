@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Month-End Close for QuickBooks & Xero: Bank Rec + Finance Dashboard | TrueTally Analytics</title>
+<meta name="description" content="Case study: a month-end close pack built from standard Xero and QuickBooks Online exports. Bank reconciliation that ties to $0.00, 8 tie-outs, a chase list and a Power BI finance dashboard. Fictional company, synthetic data.">
+<link rel="canonical" href="https://truetallyanalytics.com/cases/month-end-close/">
+<link rel="icon" href="../../brand/TrueTally_Symbol.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TrueTally Analytics">
+<meta property="og:title" content="Month-end close for QuickBooks & Xero that ties out to $0.00">
+<meta property="og:description" content="Bank reconciliation + 8 tie-outs + Power BI finance dashboard from standard exports. Demo case, synthetic data.">
+<meta property="og:url" content="https://truetallyanalytics.com/cases/month-end-close/">
+<meta property="og:image" content="https://truetallyanalytics.com/img/p15.jpg">
+<meta name="theme-color" content="#0A2540">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=20261202a">
+<style>
+.case{padding:48px 0 72px}.case h1{font-size:clamp(32px,4vw,48px);font-weight:800;margin:14px 0 16px}
+.case h2{font-size:clamp(24px,2.6vw,32px);margin:48px 0 14px}.case p{margin:0 0 14px;color:var(--body)}
+.case .lead{font-size:19px;max-width:820px}.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.case-meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.case figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.case figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.case ol.steps-list{list-style:decimal;padding-left:22px;color:var(--body)}.case ol.steps-list li{margin:6px 0}
+.case ul.bul{list-style:disc;padding-left:22px;color:var(--body)}.case ul.bul li{margin:6px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.kpi b{display:block;font-size:24px;color:var(--navy)}.kpi small{color:var(--muted)}
+.demo-note{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:12px 16px;color:var(--amber);font-size:15px;margin:18px 0}
+.case table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+.case th,.case td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;font-size:15px}.case th{background:var(--gray)}
+.case video{display:block;width:100%;height:auto;background:#0d1424}
+.case-cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:32px;margin-top:56px}.case-cta h2{color:#fff;margin-top:0}.case-cta p{color:#C9D6E5}
+.crumbs{font-size:14px;color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Month-end close for QuickBooks & Xero that ties out to $0.00","about":["Bank reconciliation","Month-end close","QuickBooks Online","Xero","Power BI"],"author":{"@type":"Organization","name":"TrueTally Analytics","url":"https://truetallyanalytics.com/"},"publisher":{"@type":"Organization","name":"TrueTally Analytics","logo":{"@type":"ImageObject","url":"https://truetallyanalytics.com/brand/TrueTally_Symbol.svg"}},"datePublished":"2026-12-15","image":"https://truetallyanalytics.com/img/p15.jpg","mainEntityOfPage":"https://truetallyanalytics.com/cases/month-end-close/","inLanguage":"en"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a href="../../" class="brand" aria-label="TrueTally Analytics home"><img src="../../brand/TrueTally_Logo_Horizontal.svg" alt="TrueTally Analytics" width="157" height="46"></a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="../../#services">Services</a></li><li><a href="../../#portfolio">Portfolio</a></li><li><a href="../../#about">About</a></li></ul></nav>
+    <div class="nav-right"><a href="../../#contact" class="btn btn-primary btn-sm">Free scope review</a></div>
+  </div>
+</header>
+<main id="main" class="case">
+<div class="container">
+  <p class="crumbs"><a href="../../">Home</a> › <a href="../../#portfolio">Portfolio</a> › Month-end close</p>
+  <p class="eyebrow-pill">Case study · QuickBooks Online &amp; Xero</p>
+  <h1>Month-end close for QuickBooks &amp; Xero that ties out to $0.00</h1>
+  <p class="lead">Your books say one cash number, the bank says another, and the month-end report takes days. This demo shows how we turn standard exports into a bank reconciliation, eight tie-out checks and a finance dashboard that answers three questions: who do we chase, can we pay next month's bills, and is the month ready to close?</p>
+  <div class="case-meta"><span>Xero / QuickBooks Online exports</span><span>Python reconciliation</span><span>Power BI</span><span>15 automated tests</span></div>
+  <p class="demo-note"><strong>Portfolio demo.</strong> Keystone Harbor Supply Co. is a fictional company and every number below comes from synthetic data. No client data is shown.</p>
+
+  <h2>The problem</h2>
+  <p>Small businesses on QuickBooks Online or Xero usually close the month in spreadsheets. Bank lines are matched by hand, a returned check or a fee goes unnoticed, and the P&amp;L goes out before anyone confirms that receivables, payables and cash actually agree with the ledger. The owner gets a report, but not an answer they can trust.</p>
+
+  <h2>What we built</h2>
+  <ol class="steps-list">
+    <li><strong>Bank reconciliation (P12).</strong> The bank statement is matched to the Xero "Account Transactions" or QuickBooks "Transaction Detail by Account" export: same amount within 5 days, checks by number, amount mismatches and duplicates flagged. The run fails if it doesn't tie to $0.00.</li>
+    <li><strong>Eight tie-outs before any chart (P15).</strong> Debits = credits every month, sales = invoice totals, AR and AP control accounts = open balances, aging buckets add up, payments match, the balance sheet balances, and the bank rec passes. A broken export never reaches the report.</li>
+    <li><strong>A finance dashboard that ends in actions.</strong> Revenue vs. breakeven, a chase list for overdue invoices, next month's bills vs. true cash, and a close checklist.</li>
+  </ol>
+
+  <figure><img src="../../img/p12.jpg" alt="Bank reconciliation report: entries to post and timing items, tied to $0.00" width="1200" height="900" loading="lazy"><figcaption>Bank reconciliation: what to post vs. what is only timing. Demo data.</figcaption></figure>
+
+  <h2>What the demo found</h2>
+  <div class="kpis">
+    <div class="kpi"><b>$0.00</b><small>Reconciliation difference (85 book lines, 83 bank lines)</small></div>
+    <div class="kpi"><b>$1,903.00</b><small>Book cash overstated, found in 4 entries</small></div>
+    <div class="kpi"><b>8 / 8</b><small>Close tie-outs passing</small></div>
+    <div class="kpi"><b>34.3%</b><small>Receivables overdue, with a chase list</small></div>
+  </div>
+  <table>
+    <thead><tr><th>Entry to post</th><th>Effect on book cash</th></tr></thead>
+    <tbody>
+      <tr><td>Customer check returned NSF (reopen the invoice)</td><td>−$1,881.48</td></tr>
+      <tr><td>Wire fee not recorded</td><td>−$25.00</td></tr>
+      <tr><td>Interest not recorded</td><td>+$12.48</td></tr>
+      <tr><td>Receipt keyed $9.00 too high</td><td>−$9.00</td></tr>
+    </tbody>
+  </table>
+  <p>Five other differences were timing only (deposits in transit and outstanding checks) and need no entry. The report keeps the two lists apart so the bookkeeper knows exactly what to post.</p>
+
+  <figure><video controls muted playsinline preload="none" poster="../../img/p15.jpg"><source src="../../img/p15_demo.mp4" type="video/mp4"></video><figcaption>Walk-through of the finance dashboard. Demo data.</figcaption></figure>
+
+  <h2>How this works with your data</h2>
+  <ul class="bul">
+    <li>You export standard reports from QuickBooks Online or Xero. No logins, no paid connectors.</li>
+    <li>We map your columns and chart of accounts, run the checks, and send you the exceptions first.</li>
+    <li>You get an Excel reconciliation with live formulas and a Power BI file you own.</li>
+    <li>Fixed scope and a written quote before any work starts. Bookkeeping and tax work are not included.</li>
+  </ul>
+
+  <div class="case-cta">
+    <h2>Want your month-end to tie out?</h2>
+    <p>Tell us your system and what the report needs to answer. You'll get a written reply with questions or a fixed quote. Prefer to talk? We can schedule a call in English, Portuguese or Spanish.</p>
+    <a href="../../#contact" class="btn btn-primary">Get a free scope review</a>
+  </div>
+  <p style="margin-top:24px">See also: <a href="../shopify-payout-reconciliation/">Shopify payout reconciliation, automated daily</a></p>
+</div>
+</main>
+<footer class="site-footer"><div class="container foot"><div class="foot-brand"><img src="../../brand/TrueTally_Logo_Horizontal_White.svg" alt="TrueTally Analytics" width="123" height="36"><span>Numbers that tie out.</span></div><ul class="foot-links"><li><a href="../../#services">Services</a></li><li><a href="../../#portfolio">Portfolio</a></li><li><a href="../../privacy.html">Privacy</a></li><li><a href="mailto:contact@truetallyanalytics.com">contact@truetallyanalytics.com</a></li></ul><p class="copy">© 2026 TrueTally Analytics. All rights reserved.</p></div></footer>
+</body>
+</html>

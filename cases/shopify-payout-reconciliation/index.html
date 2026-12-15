@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify Payout Reconciliation, Automated Daily with n8n | TrueTally Analytics</title>
+<meta name="description" content="Case study: a daily n8n workflow that ties Shopify payouts to orders, finds missing and short payouts, and sends one alert with the action to take. Fictional company, synthetic data.">
+<link rel="canonical" href="https://truetallyanalytics.com/cases/shopify-payout-reconciliation/">
+<link rel="icon" href="../../brand/TrueTally_Symbol.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TrueTally Analytics">
+<meta property="og:title" content="Shopify payouts that tie out to your orders, every morning">
+<meta property="og:description" content="A daily n8n workflow finds missing and short Shopify payouts. Demo case, synthetic data.">
+<meta property="og:url" content="https://truetallyanalytics.com/cases/shopify-payout-reconciliation/">
+<meta property="og:image" content="https://truetallyanalytics.com/img/p14.jpg">
+<meta name="theme-color" content="#0A2540">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=20261202a">
+<style>
+.case{padding:48px 0 72px}.case h1{font-size:clamp(32px,4vw,48px);font-weight:800;margin:14px 0 16px}
+.case h2{font-size:clamp(24px,2.6vw,32px);margin:48px 0 14px}.case p{margin:0 0 14px;color:var(--body)}
+.case .lead{font-size:19px;max-width:820px}.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.case-meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.case figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.case figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.case ol.steps-list{list-style:decimal;padding-left:22px;color:var(--body)}.case ol.steps-list li{margin:6px 0}
+.case ul.bul{list-style:disc;padding-left:22px;color:var(--body)}.case ul.bul li{margin:6px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.kpi b{display:block;font-size:24px;color:var(--navy)}.kpi small{color:var(--muted)}
+.demo-note{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:12px 16px;color:var(--amber);font-size:15px;margin:18px 0}
+.case table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+.case th,.case td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;font-size:15px}.case th{background:var(--gray)}
+.case video{display:block;width:100%;height:auto;background:#0d1424}
+.case-cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:32px;margin-top:56px}.case-cta h2{color:#fff;margin-top:0}.case-cta p{color:#C9D6E5}
+.crumbs{font-size:14px;color:var(--muted)}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Shopify payouts that tie out to your orders, every morning","about":["Shopify payouts","Reconciliation","n8n","Automation"],"author":{"@type":"Organization","name":"TrueTally Analytics","url":"https://truetallyanalytics.com/"},"publisher":{"@type":"Organization","name":"TrueTally Analytics","logo":{"@type":"ImageObject","url":"https://truetallyanalytics.com/brand/TrueTally_Symbol.svg"}},"datePublished":"2026-12-15","image":"https://truetallyanalytics.com/img/p14.jpg","mainEntityOfPage":"https://truetallyanalytics.com/cases/shopify-payout-reconciliation/","inLanguage":"en"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a href="../../" class="brand" aria-label="TrueTally Analytics home"><img src="../../brand/TrueTally_Logo_Horizontal.svg" alt="TrueTally Analytics" width="157" height="46"></a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="../../#services">Services</a></li><li><a href="../../#portfolio">Portfolio</a></li><li><a href="../../#about">About</a></li></ul></nav>
+    <div class="nav-right"><a href="../../#contact" class="btn btn-primary btn-sm">Free scope review</a></div>
+  </div>
+</header>
+<main id="main" class="case">
+<div class="container">
+  <p class="crumbs"><a href="../../">Home</a> › <a href="../../#portfolio">Portfolio</a> › Shopify payout reconciliation</p>
+  <p class="eyebrow-pill">Case study · Shopify · Automation</p>
+  <h1>Shopify payouts that tie out to your orders, every morning</h1>
+  <p class="lead">Shopify deposits arrive net of fees, refunds and adjustments, a day or two after the sale. When a payout is missing or short, most stores only notice weeks later, if ever. This demo shows a free, self-hosted workflow that checks every day automatically and tells you exactly which payouts to ask Shopify about.</p>
+  <div class="case-meta"><span>Shopify order &amp; payout exports</span><span>n8n (self-hosted, free)</span><span>Python cross-check</span><span>7 automated tests</span></div>
+  <p class="demo-note"><strong>Portfolio demo.</strong> Saltwater Supply Co. is a fictional company and every number below comes from synthetic data. No client data is shown.</p>
+
+  <h2>The problem</h2>
+  <p>A store's sales report and its bank deposits never show the same numbers. Card fees, refunds, chargebacks and payout timing get in the way, so checking payouts by hand takes hours and is usually skipped. Money that Shopify never paid simply goes unnoticed.</p>
+
+  <h2>What we built</h2>
+  <ol class="steps-list">
+    <li><strong>A daily n8n workflow</strong> (7:00 AM) reads the Shopify orders and payouts exports.</li>
+    <li><strong>Clean and rebuild each day:</strong> duplicate order rows removed, card fees recomputed, and the expected payout calculated as charges − refunds − fees + adjustments, in whole cents.</li>
+    <li><strong>Match and flag:</strong> any day off by more than $0.05 becomes an exception, while explained items such as a chargeback are not flagged.</li>
+    <li><strong>One alert a person can act on:</strong> how much was paid vs. expected, which days need an inquiry, and the next action for each.</li>
+    <li><strong>Independent check:</strong> the same logic in plain Python must match the n8n output row by row before anything is trusted.</li>
+  </ol>
+
+  <figure><img src="../../img/p14.jpg" alt="n8n workflow for Shopify payout reconciliation with the daily alert" width="1200" height="900" loading="lazy"><figcaption>The workflow and the alert it sends. Demo data.</figcaption></figure>
+
+  <h2>What the demo found (October)</h2>
+  <div class="kpis">
+    <div class="kpi"><b>31</b><small>Days reconciled automatically</small></div>
+    <div class="kpi"><b>$2,047.65</b><small>Owed on 2 days, with the inquiry to open</small></div>
+    <div class="kpi"><b>1</b><small>Duplicate order removed before matching</small></div>
+    <div class="kpi"><b>0</b><small>False alarms: the chargeback was explained, not flagged</small></div>
+  </div>
+  <table>
+    <thead><tr><th>Day</th><th>Issue</th><th>Next action</th></tr></thead>
+    <tbody>
+      <tr><td>10/09</td><td>Payout missing (−$2,010.25)</td><td>Open a payout inquiry with Shopify</td></tr>
+      <tr><td>10/22</td><td>Payout short (−$37.40)</td><td>Open a payout inquiry and compare with the payout's transactions</td></tr>
+    </tbody>
+  </table>
+  <p>Shopify paid $53,357.42 of $55,405.07 expected. Demo assumptions are stated in the alert itself: fees estimated at 2.9% + $0.30 and a fixed 2-day payout lag. With real data we match by payout ID from Shopify's payout transactions export.</p>
+
+  <h2>How this works with your store</h2>
+  <ul class="bul">
+    <li>Runs on free, self-hosted n8n or as a small Python script. No paid apps or subscriptions.</li>
+    <li>Your credentials stay with you. The workflow file stores none.</li>
+    <li>Alerts by email, or results written to Google Sheets or CSV files.</li>
+    <li>Fixed scope and a written quote before any work starts.</li>
+  </ul>
+
+  <div class="case-cta">
+    <h2>Want to know if Shopify paid you everything?</h2>
+    <p>Tell us your store setup and what you need to check. You'll get a written reply with questions or a fixed quote. Prefer to talk? We can schedule a call in English, Portuguese or Spanish.</p>
+    <a href="../../#contact" class="btn btn-primary">Get a free scope review</a>
+  </div>
+  <p style="margin-top:24px">See also: <a href="../month-end-close/">Month-end close for QuickBooks &amp; Xero</a></p>
+</div>
+</main>
+<footer class="site-footer"><div class="container foot"><div class="foot-brand"><img src="../../brand/TrueTally_Logo_Horizontal_White.svg" alt="TrueTally Analytics" width="123" height="36"><span>Numbers that tie out.</span></div><ul class="foot-links"><li><a href="../../#services">Services</a></li><li><a href="../../#portfolio">Portfolio</a></li><li><a href="../../privacy.html">Privacy</a></li><li><a href="mailto:contact@truetallyanalytics.com">contact@truetallyanalytics.com</a></li></ul><p class="copy">© 2026 TrueTally Analytics. All rights reserved.</p></div></footer>
+</body>
+</html>
