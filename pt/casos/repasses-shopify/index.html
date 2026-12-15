@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conferência de repasses da Shopify todo dia | TrueTally Analytics</title>
+<meta name="description" content="Exemplo prático: uma conferência automática que compara, todo dia, o que a Shopify deveria pagar com o que ela pagou de verdade. Empresa fictícia, números inventados. Atendimento em português.">
+<link rel="canonical" href="https://truetallyanalytics.com/pt/casos/repasses-shopify/">
+<link rel="alternate" hreflang="en" href="https://truetallyanalytics.com/cases/shopify-payout-reconciliation/">
+<link rel="alternate" hreflang="pt-BR" href="https://truetallyanalytics.com/pt/casos/repasses-shopify/">
+<link rel="icon" href="../../../brand/TrueTally_Symbol.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="A Shopify te pagou tudo? Conferência de repasses todo dia">
+<meta property="og:description" content="Exemplo com números inventados: US$ 2.047,65 que a Shopify não tinha pago.">
+<meta property="og:url" content="https://truetallyanalytics.com/pt/casos/repasses-shopify/">
+<meta property="og:image" content="https://truetallyanalytics.com/img/p14.jpg">
+<meta name="theme-color" content="#0A2540">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../styles.css?v=20261202a">
+<style>
+.case{padding:48px 0 72px}.case h1{font-size:clamp(32px,4vw,48px);font-weight:800;margin:14px 0 16px}
+.case h2{font-size:clamp(24px,2.6vw,32px);margin:48px 0 14px}.case p{margin:0 0 14px;color:var(--body)}
+.case .lead{font-size:19px;max-width:820px}.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.case-meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.case figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.case figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.case ol.steps-list{list-style:decimal;padding-left:22px;color:var(--body)}.case ol.steps-list li{margin:6px 0}
+.case ul.bul{list-style:disc;padding-left:22px;color:var(--body)}.case ul.bul li{margin:6px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.kpi b{display:block;font-size:24px;color:var(--navy)}.kpi small{color:var(--muted)}
+.demo-note{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:12px 16px;color:var(--amber);font-size:15px;margin:18px 0}
+.case table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+.case th,.case td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;font-size:15px}.case th{background:var(--gray)}
+.case video{display:block;width:100%;height:auto;background:#0d1424}
+.case-cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:32px;margin-top:56px}.case-cta h2{color:#fff;margin-top:0}.case-cta p{color:#C9D6E5}
+.crumbs{font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="site-header"><div class="container nav">
+<a href="../../" class="brand" aria-label="TrueTally Analytics"><img src="../../../brand/TrueTally_Logo_Horizontal.svg" alt="TrueTally Analytics" width="157" height="46"></a>
+<nav aria-label="Principal"><ul class="nav-links"><li><a href="../../#services">Serviços</a></li><li><a href="../../#portfolio">Portfólio</a></li><li><a href="../../#about">Sobre</a></li></ul></nav>
+<div class="nav-right"><div class="lang"><a href="../../../cases/shopify-payout-reconciliation/" hreflang="en" lang="en">EN</a><a href="./" hreflang="pt-BR" aria-current="page">PT</a></div><a href="../../#contact" class="btn btn-primary btn-sm">Avaliação grátis</a></div>
+</div></header>
+<main id="main" class="case">
+<div class="container">
+  <p class="crumbs"><a href="../../">Início</a> › <a href="../../#portfolio">Portfólio</a> › Repasses da Shopify</p>
+  <p class="eyebrow-pill">Exemplo prático · Shopify · Automação</p>
+  <h1>A Shopify te pagou tudo? Conferência de repasses todo dia</h1>
+  <p class="lead">O dinheiro das vendas da Shopify cai na conta já descontado de taxas, devoluções e ajustes, um ou dois dias depois da venda. Quando um repasse falta ou vem menor, a maioria das lojas só percebe semanas depois, quando percebe. Neste exemplo mostramos uma conferência automática e gratuita que olha todos os dias e avisa exatamente quais repasses você precisa cobrar da Shopify.</p>
+  <div class="case-meta"><span>Relatórios da Shopify</span><span>Automação gratuita</span><span>Aviso diário</span><span>Atendimento em português</span></div>
+  <p class="demo-note"><strong>Exemplo de portfólio.</strong> A Saltwater Supply Co. é uma empresa fictícia e todos os números abaixo são inventados. Nenhum dado de cliente aparece aqui.</p>
+
+  <h2>O problema</h2>
+  <p>O relatório de vendas da loja e os depósitos no banco nunca mostram os mesmos números. Taxa do cartão, devolução, contestação e o prazo do repasse atrapalham a conta. Conferir isso na mão leva horas, então quase ninguém confere. E o dinheiro que a Shopify nunca pagou simplesmente some sem ninguém ver.</p>
+
+  <h2>O que fizemos</h2>
+  <ol class="steps-list">
+    <li><strong>Todo dia, às 7h da manhã,</strong> a conferência lê os relatórios de pedidos e de repasses da Shopify.</li>
+    <li><strong>Arruma e recalcula cada dia:</strong> tira pedidos repetidos, recalcula a taxa do cartão e calcula quanto deveria ter caído: vendas, menos devoluções, menos taxas, mais ajustes.</li>
+    <li><strong>Compara e avisa:</strong> se algum dia ficou mais de 5 centavos diferente, vira um alerta. O que tem explicação, como uma contestação de cliente, não gera alarme falso.</li>
+    <li><strong>Um aviso que dá para resolver:</strong> quanto foi pago, quanto era esperado, quais dias cobrar e o que fazer em cada um.</li>
+  </ol>
+
+  <figure><img src="../../../img/p14.jpg" alt="Automação que confere os repasses da Shopify e o aviso diário" width="1200" height="900" loading="lazy"><figcaption>A automação e o aviso que ela manda (imagem em inglês). Números inventados.</figcaption></figure>
+
+  <h2>O que o exemplo encontrou (outubro)</h2>
+  <div class="kpis">
+    <div class="kpi"><b>31</b><small>Dias conferidos automaticamente</small></div>
+    <div class="kpi"><b>US$ 2.047,65</b><small>Faltando em 2 dias, com o pedido de explicação a abrir</small></div>
+    <div class="kpi"><b>1</b><small>Pedido repetido removido antes da conferência</small></div>
+    <div class="kpi"><b>0</b><small>Alarmes falsos: a contestação foi explicada, não marcada</small></div>
+  </div>
+  <table>
+    <thead><tr><th>Dia</th><th>Problema</th><th>O que fazer</th></tr></thead>
+    <tbody>
+      <tr><td>09/10</td><td>Repasse não caiu (−US$ 2.010,25)</td><td>Abrir um pedido de explicação com a Shopify</td></tr>
+      <tr><td>22/10</td><td>Repasse veio menor (−US$ 37,40)</td><td>Abrir um pedido de explicação e comparar com os detalhes do repasse</td></tr>
+    </tbody>
+  </table>
+  <p>A Shopify pagou US$ 53.357,42 de US$ 55.405,07 esperados. As premissas do exemplo aparecem no próprio aviso: taxa estimada em 2,9% + US$ 0,30 e repasse sempre 2 dias depois da venda. Com dados reais, a conferência usa o número de cada repasse que a própria Shopify informa.</p>
+
+  <h2>Como funciona com a sua loja</h2>
+  <ul class="bul">
+    <li>Roda numa ferramenta gratuita, sem assinatura nem aplicativo pago.</li>
+    <li>Suas senhas ficam com você. A gente não precisa delas.</li>
+    <li>O aviso chega por e-mail ou numa planilha do Google.</li>
+    <li>Preço fechado e escopo por escrito antes de começar.</li>
+  </ul>
+
+  <div class="case-cta">
+    <h2>Quer saber se a Shopify te pagou tudo?</h2>
+    <p>Conte como é a sua loja e o que você quer conferir. Você recebe uma resposta por escrito com perguntas ou um orçamento fechado. Se preferir conversar, marcamos uma ligação ou uma reunião presencial no sul da Flórida, em português.</p>
+    <a href="../../#contact" class="btn btn-primary">Pedir avaliação grátis</a>
+  </div>
+  <p style="margin-top:24px">Veja também: <a href="../fechamento-do-mes/">Fechamento do mês no QuickBooks e Xero</a></p>
+</div>
+</main>
+<footer class="site-footer"><div class="container foot"><div class="foot-brand"><img src="../../../brand/TrueTally_Logo_Horizontal_White.svg" alt="TrueTally Analytics" width="123" height="36"><span>Números que batem.</span></div><ul class="foot-links"><li><a href="../../#services">Serviços</a></li><li><a href="../../#portfolio">Portfólio</a></li><li><a href="../../privacy.html">Privacidade</a></li><li><a href="mailto:contact@truetallyanalytics.com">contact@truetallyanalytics.com</a></li></ul><p class="copy">© 2026 TrueTally Analytics. Todos os direitos reservados.</p></div></footer>
+</body>
+</html>
