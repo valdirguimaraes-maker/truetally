@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fechamento do mês no QuickBooks e Xero: banco e sistema batendo | TrueTally Analytics</title>
+<meta name="description" content="Exemplo prático: como conferir o banco com o QuickBooks ou Xero todo mês, achar o que está errado e ter relatórios em que você pode confiar. Empresa fictícia, números inventados. Atendimento em português.">
+<link rel="canonical" href="https://truetallyanalytics.com/pt/casos/fechamento-do-mes/">
+<link rel="alternate" hreflang="en" href="https://truetallyanalytics.com/cases/month-end-close/">
+<link rel="alternate" hreflang="pt-BR" href="https://truetallyanalytics.com/pt/casos/fechamento-do-mes/">
+<link rel="icon" href="../../../brand/TrueTally_Symbol.svg" type="image/svg+xml">
+<meta property="og:type" content="article"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Fechamento do mês: quando o banco e o sistema finalmente batem">
+<meta property="og:description" content="Exemplo com números inventados: como achamos US$ 1.903 de diferença entre o banco e o sistema.">
+<meta property="og:url" content="https://truetallyanalytics.com/pt/casos/fechamento-do-mes/">
+<meta property="og:image" content="https://truetallyanalytics.com/img/p15.jpg">
+<meta name="theme-color" content="#0A2540">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../styles.css?v=20261202a">
+<style>
+.case{padding:48px 0 72px}.case h1{font-size:clamp(32px,4vw,48px);font-weight:800;margin:14px 0 16px}
+.case h2{font-size:clamp(24px,2.6vw,32px);margin:48px 0 14px}.case p{margin:0 0 14px;color:var(--body)}
+.case .lead{font-size:19px;max-width:820px}.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.case-meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.case figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.case figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.case ol.steps-list{list-style:decimal;padding-left:22px;color:var(--body)}.case ol.steps-list li{margin:6px 0}
+.case ul.bul{list-style:disc;padding-left:22px;color:var(--body)}.case ul.bul li{margin:6px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:20px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.kpi b{display:block;font-size:24px;color:var(--navy)}.kpi small{color:var(--muted)}
+.demo-note{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:12px 16px;color:var(--amber);font-size:15px;margin:18px 0}
+.case table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;margin:14px 0}
+.case th,.case td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;font-size:15px}.case th{background:var(--gray)}
+.case video{display:block;width:100%;height:auto;background:#0d1424}
+.case-cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:32px;margin-top:56px}.case-cta h2{color:#fff;margin-top:0}.case-cta p{color:#C9D6E5}
+.crumbs{font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header class="site-header"><div class="container nav">
+<a href="../../" class="brand" aria-label="TrueTally Analytics"><img src="../../../brand/TrueTally_Logo_Horizontal.svg" alt="TrueTally Analytics" width="157" height="46"></a>
+<nav aria-label="Principal"><ul class="nav-links"><li><a href="../../#services">Serviços</a></li><li><a href="../../#portfolio">Portfólio</a></li><li><a href="../../#about">Sobre</a></li></ul></nav>
+<div class="nav-right"><div class="lang"><a href="../../../cases/month-end-close/" hreflang="en" lang="en">EN</a><a href="./" hreflang="pt-BR" aria-current="page">PT</a></div><a href="../../#contact" class="btn btn-primary btn-sm">Avaliação grátis</a></div>
+</div></header>
+<main id="main" class="case">
+<div class="container">
+  <p class="crumbs"><a href="../../">Início</a> › <a href="../../#portfolio">Portfólio</a> › Fechamento do mês</p>
+  <p class="eyebrow-pill">Exemplo prático · QuickBooks e Xero</p>
+  <h1>Fechamento do mês: quando o banco e o sistema finalmente batem</h1>
+  <p class="lead">O sistema diz que você tem um valor em caixa, o banco mostra outro, e o relatório do mês demora dias para sair. Neste exemplo mostramos, passo a passo, como conferimos o banco com o QuickBooks ou o Xero, separamos o que precisa ser corrigido do que é só questão de prazo, e entregamos um painel simples que responde três perguntas: quem precisa pagar a empresa, se dá para pagar as contas do mês que vem, e se o mês está pronto para fechar.</p>
+  <div class="case-meta"><span>QuickBooks Online e Xero</span><span>Conferência automática</span><span>Painel no Power BI</span><span>Atendimento em português</span></div>
+  <p class="demo-note"><strong>Exemplo de portfólio.</strong> A Keystone Harbor Supply Co. é uma empresa fictícia e todos os números abaixo são inventados. Nenhum dado de cliente aparece aqui.</p>
+
+  <h2>O problema</h2>
+  <p>Muita pequena empresa fecha o mês em planilha. A conferência do banco é feita no olho, um cheque devolvido ou uma tarifa passa despercebida, e o relatório sai antes de alguém confirmar se o que os clientes devem, o que a empresa deve e o dinheiro em caixa batem com o sistema. O dono recebe um relatório, mas não uma resposta em que possa confiar.</p>
+
+  <h2>O que fizemos</h2>
+  <ol class="steps-list">
+    <li><strong>Conferência do banco.</strong> Cada linha do extrato é comparada com o lançamento no QuickBooks ou no Xero. Mesmo valor, poucos dias de diferença: bateu. O que sobra é analisado.</li>
+    <li><strong>Oito conferências antes de qualquer gráfico.</strong> Se o sistema exportou algo errado, o relatório não sai. Assim ninguém toma decisão com número furado.</li>
+    <li><strong>Um painel que termina em ação.</strong> Quem cobrar esta semana, se o caixa cobre as contas do próximo mês e o que falta para fechar.</li>
+  </ol>
+
+  <figure><img src="../../../img/p12.jpg" alt="Conferência bancária: o que lançar e o que é só prazo, diferença zero" width="1200" height="900" loading="lazy"><figcaption>Conferência bancária: o que precisa ser lançado e o que é só questão de prazo. Números inventados.</figcaption></figure>
+
+  <h2>O que o exemplo encontrou</h2>
+  <div class="kpis">
+    <div class="kpi"><b>US$ 0,00</b><small>Diferença final entre banco e sistema</small></div>
+    <div class="kpi"><b>US$ 1.903,00</b><small>A mais no sistema do que no banco, achados em 4 lançamentos</small></div>
+    <div class="kpi"><b>8 de 8</b><small>Conferências do fechamento aprovadas</small></div>
+    <div class="kpi"><b>34,3%</b><small>Do valor a receber estava atrasado, com lista de quem cobrar</small></div>
+  </div>
+  <table>
+    <thead><tr><th>O que precisava ser lançado</th><th>Efeito no caixa do sistema</th></tr></thead>
+    <tbody>
+      <tr><td>Cheque de cliente devolvido (a fatura volta a ficar em aberto)</td><td>−US$ 1.881,48</td></tr>
+      <tr><td>Tarifa de transferência não lançada</td><td>−US$ 25,00</td></tr>
+      <tr><td>Juros recebidos não lançados</td><td>+US$ 12,48</td></tr>
+      <tr><td>Recebimento digitado US$ 9,00 a mais</td><td>−US$ 9,00</td></tr>
+    </tbody>
+  </table>
+  <p>Outras cinco diferenças eram só de prazo (depósitos que ainda não caíram e cheques emitidos que ainda não foram compensados) e não precisam de lançamento. O relatório separa as duas listas para que quem cuida da contabilidade saiba exatamente o que lançar.</p>
+
+  <figure><video controls muted playsinline preload="none" poster="../../../img/p15.jpg"><source src="../../../img/p15_demo.mp4" type="video/mp4"></video><figcaption>Demonstração do painel financeiro (em inglês). Números inventados.</figcaption></figure>
+
+  <h2>Como funciona com a sua empresa</h2>
+  <ul class="bul">
+    <li>Você exporta relatórios padrão do QuickBooks Online ou do Xero. Sem passar senha, sem conector pago.</li>
+    <li>A gente organiza, confere tudo e te mostra primeiro o que não bateu.</li>
+    <li>Você recebe uma planilha de conciliação e um painel que são seus.</li>
+    <li>Preço fechado e escopo por escrito antes de começar. Não fazemos contabilidade nem imposto. Para isso, trabalhamos junto com o seu contador.</li>
+  </ul>
+
+  <div class="case-cta">
+    <h2>Quer que o seu fechamento do mês bata?</h2>
+    <p>Conte qual sistema você usa e o que o relatório precisa responder. Você recebe uma resposta por escrito com perguntas ou um orçamento fechado. Se preferir conversar, marcamos uma ligação ou uma reunião presencial no sul da Flórida, em português.</p>
+    <a href="../../#contact" class="btn btn-primary">Pedir avaliação grátis</a>
+  </div>
+</div>
+</main>
+<footer class="site-footer"><div class="container foot"><div class="foot-brand"><img src="../../../brand/TrueTally_Logo_Horizontal_White.svg" alt="TrueTally Analytics" width="123" height="36"><span>Números que batem.</span></div><ul class="foot-links"><li><a href="../../#services">Serviços</a></li><li><a href="../../#portfolio">Portfólio</a></li><li><a href="../../privacy.html">Privacidade</a></li><li><a href="mailto:contact@truetallyanalytics.com">contact@truetallyanalytics.com</a></li></ul><p class="copy">© 2026 TrueTally Analytics. Todos os direitos reservados.</p></div></footer>
+</body>
+</html>
